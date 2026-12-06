@@ -1,0 +1,22 @@
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+/app.js
+  Cache-Control: public, max-age=31536000, immutable
+/ia.js
+  Cache-Control: public, max-age=31536000, immutable
+/bv.js
+  Cache-Control: public, max-age=31536000, immutable
+/tour.js
+  Cache-Control: public, max-age=31536000, immutable
+/wg.js
+  Cache-Control: public, max-age=31536000, immutable
