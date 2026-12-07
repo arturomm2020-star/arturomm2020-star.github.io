@@ -92,7 +92,7 @@ function anillo(p, col, size) {
 function base(col) {
   const w = new ListWidget();
   const g = new LinearGradient();
-  g.colors = [mix(col || "#C9B8FF", 0.3), new Color("#121216"), new Color(BG)];
+  g.colors = [mix(col || "#E5E5EA", 0.3), new Color("#121216"), new Color(BG)];
   g.locations = [0, 0.55, 1];
   g.startPoint = new Point(1, 0); g.endPoint = new Point(0, 1);
   w.backgroundGradient = g;
@@ -102,7 +102,7 @@ function base(col) {
 }
 function kick(w, t, col) {
   const s = w.addStack(); s.centerAlignContent();
-  const dot = s.addText("●"); dot.font = Font.systemFont(7); dot.textColor = hex(col || "#C9B8FF");
+  const dot = s.addText("●"); dot.font = Font.systemFont(7); dot.textColor = hex(col || "#E5E5EA");
   s.addSpacer(5);
   const k = s.addText(t.toUpperCase()); k.font = Font.boldSystemFont(10); k.textColor = new Color("#ffffff", 0.5);
   return s;
@@ -120,7 +120,7 @@ function chip(w, m, extra) {
 }
 
 function wAhora(wg, fam) {
-  const e = estado(wg), col = e.m ? e.m.col : "#C9B8FF", w = base(col);
+  const e = estado(wg), col = e.m ? e.m.col : "#E5E5EA", w = base(col);
   if (e.tipo === "ahora") {
     kick(w, "Ahora · " + e.m.a, col);
     const small = fam === "small";
@@ -155,7 +155,7 @@ function wAhora(wg, fam) {
   return w;
 }
 function wTareas(wg) {
-  const w = base("#E8C07A"); kick(w, "Tareas hoy", "#E8C07A"); w.addSpacer(6);
+  const w = base("#D1D1D6"); kick(w, "Tareas hoy", "#D1D1D6"); w.addSpacer(6);
   const hoy = hoyStr(), t = (wg.tareas || []).filter((x) => x.d === hoy);
   const n = w.addText(String(t.length)); n.font = Font.boldSystemFont(40); n.textColor = FG;
   const s = w.addText(t.length ? (t.length === 1 ? "pendiente" : "pendientes") : "¡todo hecho!"); s.font = Font.systemFont(12); s.textColor = dim;
@@ -164,26 +164,26 @@ function wTareas(wg) {
   return w;
 }
 function wHabitos(wg) {
-  const w = base("#9AD4AE"); kick(w, "Hábitos", "#9AD4AE");
+  const w = base("#E5E5EA"); kick(w, "Hábitos", "#E5E5EA");
   const h = wg.hab || { n: 0, h: 0 };
   w.addSpacer(4);
-  const im = w.addImage(anillo(h.n ? h.h / h.n : 0, "#9AD4AE", 120)); im.imageSize = new Size(56, 56);
+  const im = w.addImage(anillo(h.n ? h.h / h.n : 0, "#E5E5EA", 120)); im.imageSize = new Size(56, 56);
   w.addSpacer();
   const t = w.addText(h.n && h.h === h.n ? "¡Completos!" : h.n ? "Te faltan " + (h.n - h.h) : "Sin hábitos"); t.font = Font.boldSystemFont(19); t.textColor = FG;
   const s = w.addText(h.h + "/" + h.n + " hoy"); s.font = Font.systemFont(12); s.textColor = dim;
   return w;
 }
 function wDinero(wg) {
-  const w = base("#8CAAFF"); kick(w, "Dinero", "#8CAAFF"); w.addSpacer();
+  const w = base("#D1D1D6"); kick(w, "Dinero", "#D1D1D6"); w.addSpacer();
   const d = wg.din || {};
   const t = w.addText(d.fmt || "—"); t.font = Font.boldSystemFont(27); t.textColor = FG; t.minimumScaleFactor = 0.5; t.lineLimit = 1;
   const s = w.addText(d.deben && d.deben !== "0 €" ? "Te deben " + d.deben : "lo que tienes"); s.font = Font.systemFont(12); s.textColor = dim;
   return w;
 }
 function wMedia(wg) {
-  const w = base("#C9B8FF"); kick(w, "Nota media", "#C9B8FF"); w.addSpacer(4);
+  const w = base("#E5E5EA"); kick(w, "Nota media", "#E5E5EA"); w.addSpacer(4);
   const v = wg.media;
-  const im = w.addImage(anillo(v == null ? 0 : v / 10, "#C9B8FF", 120)); im.imageSize = new Size(56, 56);
+  const im = w.addImage(anillo(v == null ? 0 : v / 10, "#E5E5EA", 120)); im.imageSize = new Size(56, 56);
   w.addSpacer();
   const t = w.addText(v == null ? "—" : String(v).replace(".", ",")); t.font = Font.boldSystemFont(30); t.textColor = FG;
   const s = w.addText(v == null ? "añade tus notas" : (wg.mediaAp || "") + " aprobadas"); s.font = Font.systemFont(12); s.textColor = dim;
@@ -193,7 +193,7 @@ function wMedia(wg) {
 
 function wHorario(wg, fam) {
   const hoy = hoyStr(), now = ahoraMin(), dia = (wg.clases || []).find((x) => x.d === hoy), cl = dia ? dia.c : [];
-  const w = base("#C9B8FF"); kick(w, "Horario · hoy", "#C9B8FF"); w.addSpacer(7);
+  const w = base("#E5E5EA"); kick(w, "Horario · hoy", "#E5E5EA"); w.addSpacer(7);
   if (!cl.length) { const t = w.addText("Hoy no hay clase"); t.font = Font.boldSystemFont(20); t.textColor = FG; return w; }
   const max = fam === "large" ? 7 : fam === "small" ? 3 : 3;
   const i0 = Math.max(0, cl.findIndex((m) => now < mins(m.h[1])));
