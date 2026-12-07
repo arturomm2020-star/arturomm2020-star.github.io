@@ -1,6 +1,6 @@
-const CACHE = 'dialo-v124';
+const CACHE = 'dialo-v125';
 const EXT = 'dialo-ext';
-const APPJS = '/app.js?v=94cf5effa3';
+const APPJS = '/app.js?v=6ac473fccd';
 const IAJS = '/ia.js?v=de840261df';
 const BASE = ['/', APPJS, IAJS, '/manifest.webmanifest', '/icons/icon-192.png', '/icons/apple-touch-icon.png', '/icons/amb.jpg'];
 // librería de la cuenta y letra: llevan versión en la dirección, se guardan para siempre
