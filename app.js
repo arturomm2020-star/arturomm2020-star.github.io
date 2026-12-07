@@ -267,19 +267,19 @@ html:not([data-tab]) #abg .cal{display:block}
 @keyframes abA{to{transform:translate(-14%,12%) scale(1.12)}}
 @keyframes abB{to{transform:translate(16%,-10%) scale(1.1)}}
 #abg .p{position:absolute;inset:0;-webkit-mask-image:linear-gradient(180deg,#000,transparent 72%);mask-image:linear-gradient(180deg,#000,transparent 72%)}
-#abg .cal{--g1:rgba(120,140,255,.26);--g2:rgba(200,120,255,.16)}
+#abg .cal{--g1:rgba(255,255,255,.1);--g2:rgba(180,180,190,.07)}
 #abg .cal .p{background-image:radial-gradient(rgba(255,255,255,.1) 1px,transparent 1.4px);background-size:22px 22px}
-#abg .tar{--g1:rgba(255,180,90,.22);--g2:rgba(255,120,120,.14)}
+#abg .tar{--g1:rgba(255,255,255,.085);--g2:rgba(170,170,175,.06)}
 #abg .tar .p{background-image:repeating-linear-gradient(180deg,transparent 0 31px,rgba(255,255,255,.055) 31px 32px)}
-#abg .ins{--g1:rgba(110,130,255,.26);--g2:rgba(90,200,255,.15)}
+#abg .ins{--g1:rgba(255,255,255,.11);--g2:rgba(190,190,200,.07)}
 #abg .ins .p{background-image:repeating-linear-gradient(135deg,transparent 0 18px,rgba(255,255,255,.045) 18px 19px)}
-#abg .hab{--g1:rgba(90,220,150,.22);--g2:rgba(60,180,255,.14)}
+#abg .hab{--g1:rgba(255,255,255,.09);--g2:rgba(160,165,170,.065)}
 #abg .hab .p{background-image:repeating-radial-gradient(circle at 85% 0%,transparent 0 34px,rgba(255,255,255,.05) 34px 35px)}
-#abg .no{--g1:rgba(255,210,110,.2);--g2:rgba(255,140,190,.14)}
+#abg .no{--g1:rgba(255,255,255,.085);--g2:rgba(175,175,180,.06)}
 #abg .no .p{background-image:linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(180deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px}
-#abg .din{--g1:rgba(80,210,180,.22);--g2:rgba(110,150,255,.15)}
+#abg .din{--g1:rgba(255,255,255,.1);--g2:rgba(165,170,185,.07)}
 #abg .din .p{background-image:repeating-linear-gradient(0deg,transparent 0 39px,rgba(255,255,255,.06) 39px 40px)}
-#abg .ia{--g1:rgba(190,140,255,.24);--g2:rgba(110,150,255,.15)}
+#abg .ia{--g1:rgba(255,255,255,.1);--g2:rgba(180,180,195,.07)}
 #abg .v{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%,transparent 50%,rgba(0,0,0,.55))}
 @media(prefers-reduced-motion:reduce),(hover:none){#abg .l:before,#abg .l:after{animation:none}}
 `,document.head.appendChild(v)}if(!document.getElementById("abg")){const v=document.createElement("div");v.id="abg",v.innerHTML=["cal","tar","ins","hab","no","din","ia"].map(w=>'<div class="l '+w+'"><div class="p"></div></div>').join("")+'<div class="v"></div>',document.body.insertBefore(v,document.body.firstChild)}if(!document.getElementById("mesCss")){const v=document.createElement("style");v.id="mesCss",v.textContent=`
