@@ -1,4 +1,4 @@
-const CACHE = 'dialo-v119';
+const CACHE = 'dialo-v120';
 const EXT = 'dialo-ext';
 const APPJS = '/app.js?v=94cf5effa3';
 const IAJS = '/ia.js?v=de840261df';
