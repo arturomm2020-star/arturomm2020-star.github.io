@@ -517,12 +517,19 @@ nav .mas:active{transform:scale(.9) rotate(90deg)}
 .c5.hoy{position:relative;z-index:2;box-shadow:0 0 0 1px rgba(255,255,255,.75),0 0 7px rgba(255,255,255,.2),0 0 16px rgba(255,255,255,.07),inset 0 0 9px rgba(255,255,255,.045)!important}`,X.textContent+=`
 @media (max-width:899px){.c5 .m5.cu5{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.15!important;padding:2px 3px!important;word-break:break-word}}
 @media (min-width:900px){
+  .inicio{grid-template-columns:372px minmax(0,1fr)!important}
+  .inicio>.izq{padding-left:20px!important;padding-right:20px!important}
+  .inicio>.der{padding-left:20px!important;padding-right:22px!important}
   .g5{gap:8px!important}
   .g5 .c5{min-height:var(--zch,120px)!important;padding:8px 8px 6px!important;gap:4px!important}
   .g5 .c5 .n{font-size:16px!important;height:26px!important;min-width:26px!important}
   .g5 .c5 .m5{font-size:12.5px!important;padding:3px 7px!important;border-radius:7px!important}
   .g5 .dw{font-size:12px!important}
   .g5 .c5{height:var(--zch,auto)!important}
+}
+@media (min-width:1360px){.inicio{grid-template-columns:400px minmax(0,1fr)!important}}
+@media (min-width:1600px){.inicio{grid-template-columns:436px minmax(0,1fr)!important}}
+@media (min-width:900px){
   .g5.zauto .c5{height:auto!important}
   .g5.zcomp .c5{padding:6px 6px 4px!important;gap:3px!important}
   .g5.zcomp .c5 .n{font-size:14.5px!important;height:22px!important;min-width:22px!important}
