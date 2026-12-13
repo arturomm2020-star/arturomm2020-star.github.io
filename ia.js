@@ -1,9 +1,9 @@
 (function(){const l=()=>window.__dl,o={busy:!1,skip:"",borrar:0,quick:null,think:null,undo:{},open:{},tw:-1},m=e=>l().u(e),se=`
 .iav{display:flex;flex-direction:column;gap:16px;min-height:100%}
 .iahd .eb b{background:linear-gradient(135deg,#9DB4FF,#C9B8FF);-webkit-background-clip:text;background-clip:text;color:transparent}
-.iapill{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;color:var(--mut);margin-top:2px}
+.iapill{white-space:nowrap;display:inline-flex;align-items:center;gap:6px;font-size:11.5px;color:var(--mut);margin-top:2px}
 .iapill i{width:6px;height:6px;border-radius:50%;background:var(--ok)}
-.ianew{height:36px;padding:0 14px;border-radius:18px;background:var(--s3);border:1px solid var(--ln2);font-size:13px;font-weight:600;color:var(--fg2)}
+.ianew{white-space:nowrap;flex:none;height:36px;padding:0 14px;border-radius:18px;background:var(--s3);border:1px solid var(--ln2);font-size:13px;font-weight:600;color:var(--fg2)}
 .ianew.warn{background:var(--bad);color:#000;border-color:var(--bad)}
 .ialist{display:flex;flex-direction:column;gap:18px;padding-bottom:8px}
 .iame{align-self:flex-end;max-width:84%;background:var(--s3);border:1px solid var(--ln);padding:10px 14px;border-radius:18px 18px 6px 18px;font-size:15px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere}
