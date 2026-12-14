@@ -1,8 +1,8 @@
-const CACHE = 'dialo-v137';
+const CACHE = 'dialo-v138';
 const EXT = 'dialo-ext';
-const APPJS = '/app.js?v=ee6b196de8';
-const IAJS = '/ia.js?v=3df95b1f79';
-const BASE = ['/', APPJS, IAJS, '/manifest.webmanifest', '/icons/icon-192.png', '/icons/apple-touch-icon.png', '/icons/amb.jpg'];
+const APPJS = '/app.js?v=18f20e6a08';
+const IAJS = '/ia.js?v=03becbf9c7';
+const BASE = ['/', APPJS, IAJS, '/manifest.webmanifest', '/icons/icon-192.png', '/icons/apple-touch-icon.png', '/icons/amb.jpg', '/vendor/supabase-2.45.4.js'];
 // librería de la cuenta y letra: llevan versión en la dirección, se guardan para siempre
 const FUERA = /^https:\/\/(cdn\.jsdelivr\.net|unpkg\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)\//;
 self.addEventListener('install', (e) => {
